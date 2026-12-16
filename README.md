@@ -1,4 +1,4 @@
-Java Snake 
+Java Snake Game
 
 Project Description
 
